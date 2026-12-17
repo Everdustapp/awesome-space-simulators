@@ -55,6 +55,7 @@ Each entry says what it does, where it runs and what it costs. Prices are US lis
 - [galaxy-sim](https://andrewdcampbell.github.io/galaxy-sim/) - Open-source WebGL N-body galaxy simulation from a student graphics project. Simulates. Free. Expect it to be rough on phones.
 - [Everdust in the browser](https://everdust.ai/play) - 27 free live scenes on WebGL 2, including a [galaxy collision](https://everdust.ai/play/galaxy-collision), a black hole, a gravity sandbox and a solar system simulator. Simulates. Free, no install.
 - [NASA Space Place: Play](https://spaceplace.nasa.gov/menu/play/) - Free space games and activities for kids, from NASA.
+- [I'm Nene Solar System to Scale](https://nene.im/solar-system-to-scale) - Interactive 3D WebGL solar system orrery with Basketball scale mode and real-time speed-of-light photon voyage, paired with a [3D Lunar Eclipse Simulator](https://nene.im/lunar-eclipse-simulator). Shows. Free in the browser, zero login.
 
 ## Spaceflight and orbital mechanics
 
