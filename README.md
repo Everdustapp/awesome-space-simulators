@@ -15,6 +15,7 @@ Each entry says what it does, where it runs and what it costs. Prices are US lis
 - [In a web browser](#in-a-web-browser)
 - [Spaceflight and orbital mechanics](#spaceflight-and-orbital-mechanics)
 - [Gravity sandboxes on phones and tablets](#gravity-sandboxes-on-phones-and-tablets)
+- [3D universes and solar system explorers on phones and tablets](#3d-universes-and-solar-system-explorers-on-phones-and-tablets)
 - [VR, AR and spatial computing](#vr-ar-and-spatial-computing)
 - [Research simulation codes](#research-simulation-codes)
 - [Data and ephemerides](#data-and-ephemerides)
@@ -73,6 +74,11 @@ Each entry says what it does, where it runs and what it costs. Prices are US lis
 - [Solar Smash](https://play.google.com/store/apps/details?id=com.paradyme.solarsmash) - Planet destruction game with a Solar System Smash mode for building systems and testing collisions. Free with ads and in-app purchases. Android, [iPhone and iPad](https://apps.apple.com/us/app/solar-smash/id1495723103).
 - [Galaxy Merge: Space Sandbox](https://apps.apple.com/us/app/galaxy-merge-space-sandbox/id6780233315) - Calm touch sandbox: fling planets, stars and comets together and they merge up to neutron stars and black holes. Free. iPhone, iPad.
 - [Everdust](https://everdust.ai) - Ready-made live simulations to touch: a galaxy collision of up to about a million stars, black holes that bend light, physics games and narrated science stories. Simulates. Free, no ads; optional Everdust Plus, and The Story of Everything is free in full. [iPhone and iPad](https://apps.apple.com/us/app/everdust-space-science-games/id6818004038), [Android](https://play.google.com/store/apps/details?id=ai.decosa.everdust).
+
+## 3D universes and solar system explorers on phones and tablets
+
+- [Solar Explorer 3D](https://apps.apple.com/us/app/solar-explorer-3d/id6752232739) - 3D solar system explorer built on real orbital data, with surface maps, landing views and mission replays for 70+ celestial bodies and spacecraft. Shows. Free with a one-time $4.99 Premium purchase. iPhone, iPad.
+- [Cosmic Horizon: 3D Universe](https://apps.apple.com/us/app/cosmic-horizon-3d-universe/id6761676087) - 3D universe explorer built on Hipparcos and Gaia DR3/DR4 catalogs, from the solar system out to the observable universe, with about 500,000 Milky Way stars, 400,000+ galaxies and 20 exoplanet systems (53 confirmed planets). Shows. Free with a one-time $4.99 Premium purchase. iPhone, iPad.
 
 ## VR, AR and spatial computing
 
